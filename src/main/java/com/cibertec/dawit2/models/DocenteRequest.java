@@ -10,7 +10,6 @@ import java.time.LocalDate;
 //No incluye el id porque este se genera automaticamente en MySQL.
 @Getter
 @Setter
-@Builder
 @NoArgsConstructor
 @AllArgsConstructor
 @Schema(name = "DocenteRequest", description = "Datos necesarios para registrar o actualizar un docente")

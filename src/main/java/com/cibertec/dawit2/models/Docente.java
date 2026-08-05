@@ -8,7 +8,6 @@ import java.time.LocalDate;
 //Modelo de respuesta (schema "Docente" del contrato OpenAPI)
 @Getter
 @Setter
-@Builder
 @NoArgsConstructor
 @AllArgsConstructor
 @Schema(name = "Docente", description = "Datos de un docente registrado en la institucion")

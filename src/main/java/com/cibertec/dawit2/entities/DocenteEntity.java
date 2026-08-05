@@ -7,7 +7,6 @@ import java.time.LocalDate;
 
 @Getter
 @Setter
-@Builder
 @Entity //Le indica a JPA que esta clase es una entidad de la base de datos
 @Table(name = "docente") //Nombre de la tabla en MySQL
 @NoArgsConstructor
